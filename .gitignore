@@ -1,0 +1,14 @@
+# Archivos del sistema operativo y de los editores de código
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Archivos temporales o de respaldo de procesadores de texto (por si editas el manual)
+~$*.docx
+*.tmp
