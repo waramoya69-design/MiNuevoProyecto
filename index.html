@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolutech Store - Sublimados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Articulos Sublimados</h1>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Ej: taza, remera, gorra...">
+        </div>
+    </header>
+
+    <main>
+    
+        <section id="cart-section" class="cart-container">
+            <h2>Carrito de compras</h2>
+            <div id="cart-items">
+            
+            </div>
+            <div class="cart-summary">
+                <p>Productos en carrito: <span id="cart-count">0</span></p>
+                <button id="clear-cart" class="btn-danger">Vaciar carrito</button>
+                <h3>Total: $<span id="total-amount">0.00</span></h3>
+            </div>
+        </section>
+
+        <hr>
+
+        
+        <section id="shop-section">
+            <div id="product-grid" class="product-grid">
+              
+            </div>
+
+           
+            <div class="pagination">
+                <button id="prevPage">Anterior</button>
+                <span id="pageInfo">Página 1 de 5</span>
+                <button id="nextPage">Siguiente</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
